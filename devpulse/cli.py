@@ -4,6 +4,7 @@ from devpulse.analyzer import ASTCodeAnalyzer
 
 
 def run_cli():
+    """Runs the DevPulse Sentinel CLI tool to scan Python files."""
     if len(sys.argv) < 2:
         print("Usage: python -m devpulse.cli <file_or_directory_path>")
         sys.exit(1)

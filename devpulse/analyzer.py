@@ -6,9 +6,11 @@ class ASTCodeAnalyzer:
     """Scans Python code using the built-in AST module to find code smells."""
 
     def __init__(self, file_path: str):
+        """Initialize the analyzer with the target file path."""
         self.file_path = file_path
 
     def analyze(self) -> List[Dict[str, Any]]:
+        """Parses the Python file and returns a list of detected issues."""
         with open(self.file_path, "r", encoding="utf-8") as f:
             code = f.read()
 
